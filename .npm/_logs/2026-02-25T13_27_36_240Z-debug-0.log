@@ -1,0 +1,18 @@
+0 verbose cli /home/ya_hmad123/.nvm/versions/node/v22.15.0/bin/node /home/ya_hmad123/.nvm/versions/node/v22.15.0/bin/npm
+1 info using npm@10.9.2
+2 info using node@v22.15.0
+3 silly config load:file:/home/ya_hmad123/.nvm/versions/node/v22.15.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/ya_hmad123/.npmrc
+5 silly config load:file:/home/ya_hmad123/.nvm/versions/node/v22.15.0/etc/npmrc
+6 verbose title npm run start agg 30s
+7 verbose argv "run" "start" "agg" "30s"
+8 verbose logfile logs-max:10 dir:/home/ya_hmad123/.npm/_logs/2026-02-25T13_27_36_240Z-
+9 verbose logfile /home/ya_hmad123/.npm/_logs/2026-02-25T13_27_36_240Z-debug-0.log
+10 silly logfile start cleaning logs, removing 1 files
+11 silly logfile done cleaning log files
+12 verbose cwd /home/ya_hmad123
+13 verbose os Linux 6.6.87.2-microsoft-standard-WSL2
+14 verbose node v22.15.0
+15 verbose npm  v10.9.2
+16 verbose exit 1
+17 verbose code 1

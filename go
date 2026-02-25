@@ -1,0 +1,1 @@
+/home/ya_hmad123/.local/opt/go-bin-v1.25.6
